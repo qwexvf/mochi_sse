@@ -18,10 +18,7 @@ pub type SseRequest {
 }
 
 pub type SseSubscription {
-  SseSubscription(
-    subscription_id: SubscriptionId,
-    pubsub: PubSub,
-  )
+  SseSubscription(subscription_id: SubscriptionId, pubsub: PubSub)
 }
 
 pub type SseError {
